@@ -1,0 +1,114 @@
+@media only screen and (min-width:200px) and (max-width:575px) {
+    .headermid {
+        max-width: 100%;
+        padding: 8px;
+    }
+
+    .headerright {
+        transform: scale(0);
+    }
+
+    .headerleft>button:nth-child(3) {
+        width: auto;
+        pad: 5px 0px;
+    }
+
+    .mainmid {
+        max-width: 100%;
+        grid-template-columns: repeat(1, 100%);
+    }
+
+    .headerleft>button:nth-child(2) {
+        margin-left: 5px;
+    }
+
+    .headerleft>button {
+        color: white;
+        font-size: 24px;
+        background-color: black;
+        border: none;
+    }
+
+    .headerleft>button:nth-child(2) {
+        color: white;
+        padding: 10px;
+        border-radius: 50%;
+        font-size: 12px;
+        margin-left: 5px;
+        background-color: #1d1d1d;
+    }
+
+    .mainleft {
+        margin-right: 10px;
+        position: unset;
+    }
+
+    .trendingsongs {
+        grid-template-columns: repeat(2, 50%);
+    }
+
+    .mainright {
+        margin: 0px 5px;
+        padding-left: 10px;
+    }
+
+    .popularartists {
+        grid-template-columns: repeat(2, 50%);
+    }
+
+    .popularalbums {
+        grid-template-columns: repeat(2, 50%);
+    }
+
+    .popularradio {
+        grid-template-columns: repeat(2, 50%);
+    }
+
+    .featuredcharts {
+        grid-template-columns: repeat(2, 50%);
+    }
+
+    .footermid {
+        grid-template-columns: repeat(1, 100%);
+    }
+
+    .footeritems {
+        margin-top: 20px;
+    }
+
+    .footerlastitem {
+        margin-top: 20px;
+    }
+
+    .signupsectionleft {
+        display: none;
+    }
+
+    .signupsection {
+        height: 64px;
+        /* 🔥 lock height */
+        padding: 0 12px;
+
+        display: flex;
+        align-items: center;
+    }
+
+    .signupbtn>button {
+        padding: 10px;
+        margin: 0px;
+    }
+
+    .signupsectionmid {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        align-items: center;
+    }
+
+    .signupbtn {
+        text-align: center;
+        margin: 0;
+    }
+
+
+}
